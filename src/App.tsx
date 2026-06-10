@@ -752,17 +752,6 @@ export default function App() {
             <p className="text-zinc-400 text-xs max-w-sm mb-6 leading-relaxed">
               Empowering team collaboration with smart, fast, and fully secure autonomous AI agents.
             </p>
-            <div className="flex gap-3">
-              <a href="#" className="w-9 h-9 border border-white/10 rounded-full flex items-center justify-center hover:text-purple-300 hover:border-purple-300 transition-colors" title="Global Status">
-                <Globe className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-9 h-9 border border-white/10 rounded-full flex items-center justify-center hover:text-purple-300 hover:border-purple-300 transition-colors" title="Share Network">
-                <Share2 className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-9 h-9 border border-white/10 rounded-full flex items-center justify-center hover:text-purple-300 hover:border-purple-300 transition-colors" title="Internal Communications">
-                <Mail className="w-4 h-4" />
-              </a>
-            </div>
           </div>
 
            {/* Directory Column */}
