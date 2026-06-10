@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  --color-primary-container: #0a0a0b;
+  --color-on-tertiary-fixed-variant: #5516be;
+  --color-outline: #919094;
+  --color-surface-dim: #141313;
+  --color-on-secondary-container: #b6b8bc;
+  --color-on-error: #690005;
+  --color-secondary: #c4c7ca;
+  --color-primary-fixed-dim: #c8c6c7;
+  --color-on-tertiary-fixed: #23005c;
+  --color-primary: #c8c6c7;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-on-primary-fixed-variant: #474647;
+  --color-tertiary: #d0bcff;
+  --color-on-secondary: #2d3134;
+  --color-surface-variant: #353434;
+  --color-tertiary-fixed: #e9ddff;
+  --color-surface-container-highest: #353434;
+  --color-surface-container-low: #1c1b1b;
+  --color-on-tertiary-container: #895af4;
+  --color-surface-bright: #3a3939;
+  --color-on-secondary-fixed-variant: #44474a;
+  --color-on-background: #e5e2e1;
+  --color-surface: #141313;
+  --color-inverse-surface: #e5e2e1;
+  --color-error: #ffb4ab;
+  --color-on-primary-container: #7a797a;
+  --color-outline-variant: #46464a;
+  --color-on-tertiary: #3c0091;
+  --color-surface-container-high: #2b2a2a;
+  --color-on-primary-fixed: #1c1b1c;
+  --color-secondary-fixed: #e0e2e6;
+  --color-on-surface: #e5e2e1;
+  --color-primary-fixed: #e5e2e3;
+  --color-on-surface-variant: #c7c6ca;
+  --color-secondary-fixed-dim: #c4c7ca;
+  --color-inverse-primary: #5f5e5f;
+  --color-surface-tint: #c8c6c7;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-tertiary-fixed-dim: #d0bcff;
+  --color-on-primary: #313031;
+  --color-on-secondary-fixed: #191c1f;
+  --color-background: #141313;
+  --color-secondary-container: #46494d;
+  --color-inverse-on-surface: #313030;
+  --color-tertiary-container: #0e002f;
+  --color-surface-container: #201f1f;
+  --color-phosphor-green: #22c55e;
+  --color-electric-violet: #8b5cf6;
+}
+
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.liquid-border {
+  position: relative;
+  background-clip: padding-box;
+  border: 1px solid transparent;
+}
+
+.liquid-border::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: -1;
+  margin: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #22c55e, #8b5cf6);
+}
+
+@utility text-glow {
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+}
+
+.chromatic-text {
+  background: linear-gradient(to right, #fff, #c8c6c7, #fff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.8s ease;
+}
+
+.chromatic-text:hover {
+  background: linear-gradient(to right, #22c55e, #8b5cf6, #22c55e);
+  background-size: 200% auto;
+  animation: shine 3s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

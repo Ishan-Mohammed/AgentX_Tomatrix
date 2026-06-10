@@ -1,0 +1,6 @@
+{
+  "name": "ToMatrix AgentX",
+  "description": "An immersive neural orchestration dashboard for AgentX. Simulates high-frequency node synthesis, encrypted security vaults, network topology map, active frequency controls, and dynamic terminal logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
